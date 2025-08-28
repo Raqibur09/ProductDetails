@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+.slick-dots .slick-active div{
+        border-right: 2px #fff solid !important;
+        color: black !important;
+}
